@@ -1,4 +1,4 @@
-# Summer 2025 Details
+# Details
 
 This workshop will take place on during the month on June. 
 
