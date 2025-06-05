@@ -12,7 +12,7 @@ Thursday June 5, 12, 19, 26
 | --- | ----------- |
 | 00-15 | Prep work, pretest, icebreaker |
 | 15-25 | GitHub and repos |
-| 25-40 | Activity 1: creating or finding and forking a repo |
+| 25-40 | Activity 1: creating or finding a repo |
 | 40-50 | GitHub Pages and templates |
 | 50-00 | Break |
 | 00-20 | Editing pages two ways |
