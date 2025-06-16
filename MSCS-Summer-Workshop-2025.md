@@ -33,3 +33,10 @@ Thursday June 5, 12, 19, 26
 | 15-30 | Collaborating |
 | 30-45 | Activity 2: new branches and PRs |
 | 45-00 | Wrap-up|
+
+# Meeting 3
+0. Open up a Codespace in a GitHub repo you want to contain a Pretext document you will start editing today.
+1. What is Pretext?
+2. How to open and edit a blank pretext book. Time to start your own activity / section.
+3. How to copy and edit other people's pretext works. 
+4. Interactive exercises with Runestone and Doenet.
