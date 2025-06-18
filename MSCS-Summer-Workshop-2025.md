@@ -26,12 +26,10 @@ Thursday June 5, 12, 19, 26
 | 00-15 | Prep work, pretest, icebreaker |
 | 15-20 | github.dev |
 | 20-30 | Codespaces |
-| 30-40 | Activity 1: create a Codespace and run a script |
-| 40-50 | Custom Codespaces |
+| 30-50 | Activity 1: create a Codespace and run a script |
 | 50-05 | Break |
-| 05-15 | Custom Codespaces 2 |
-| 15-30 | Collaborating |
-| 30-45 | Activity 2: new branches and PRs |
+| 05-35 | Custom Codespaces |
+| 35-45 | Intro to Collaborating |
 | 45-00 | Wrap-up|
 
 # Meeting 3
@@ -40,3 +38,4 @@ Thursday June 5, 12, 19, 26
 2. How to open and edit a blank pretext book. Time to start your own activity / section.
 3. How to copy and edit other people's pretext works. 
 4. Interactive exercises with Runestone and Doenet.
+5. More on collaboration, branches, and PRs
